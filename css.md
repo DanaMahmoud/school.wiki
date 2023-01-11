@@ -1,10 +1,3 @@
-/*
-  Name: Group 9 Website
-  By: Loay Qannan
-  Email: engloayqannan@hotmail.com
-  Date: 27/6/2021
-  Main-Color: #fff568
- */
 
 /* Start General Css */
 * {
